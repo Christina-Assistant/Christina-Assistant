@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-label="Vesper — 自研 AI 推理运行时与训练流水线">
+  <title>Vesper — 自研 AI 推理运行时与训练流水线</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="1" stop-color="#060916"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.85"/>
+      <stop offset="0.55" stop-color="#ec4899" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#334155" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="num" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#ec4899" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ec4899" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#ec4899" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="198" rx="20" fill="url(#bg)" stroke="url(#border)" stroke-width="1.5"/>
+  <circle cx="900" cy="40" r="190" fill="url(#glow)">
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="6s" repeatCount="indefinite"/>
+  </circle>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">
+    <!-- index + divider -->
+    <text x="42" y="124" font-size="58" font-weight="800" fill="url(#num)">02</text>
+    <line x1="122" y1="42" x2="122" y2="158" stroke="#1e293b" stroke-width="1.5"/>
+
+    <!-- badge -->
+    <rect x="854.0" y="24" width="106.0" height="26" rx="13" fill="#8b5cf6" fill-opacity="0.14" stroke="#8b5cf6" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="907.0" y="41.5" font-size="12" font-weight="700" letter-spacing="1.5" fill="#8b5cf6" text-anchor="middle">AI RUNTIME</text>
+
+    <!-- monogram -->
+    <rect x="884" y="64" width="76" height="76" rx="20" fill="url(#accent)" opacity="0.92"/>
+    <text x="922" y="111.8" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">V</text>
+
+    <!-- copy -->
+    <text x="142" y="80" font-size="32" font-weight="800" fill="#f8fafc">Vesper</text>
+    <text x="142" y="112" font-size="17" font-weight="500" fill="#94a3b8">自研 AI 推理运行时与训练流水线</text>
+    <text x="142" y="144" font-size="14.5" fill="#cbd5e1">Rust/Candle runtime speaking OpenAI &amp; Anthropic protocols, with LoRA training, RAG and tool calling.</text>
+
+    <!-- chips -->
+    <rect x="142.0" y="160" width="125.8" height="28" rx="9" fill="#8b5cf6" fill-opacity="0.12" stroke="#ec4899" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="204.9" y="178.5" font-size="12.5" font-weight="600" fill="#e2e8f0" text-anchor="middle">Rust · Candle</text>
+    <rect x="276.8" y="160" width="55.3" height="28" rx="9" fill="#8b5cf6" fill-opacity="0.12" stroke="#ec4899" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="304.4" y="178.5" font-size="12.5" font-weight="600" fill="#e2e8f0" text-anchor="middle">Axum</text>
+    <rect x="341.1" y="160" width="71.0" height="28" rx="9" fill="#8b5cf6" fill-opacity="0.12" stroke="#ec4899" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="376.6" y="178.5" font-size="12.5" font-weight="600" fill="#e2e8f0" text-anchor="middle">Python</text>
+    <rect x="421.1" y="160" width="133.6" height="28" rx="9" fill="#8b5cf6" fill-opacity="0.12" stroke="#ec4899" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="487.9" y="178.5" font-size="12.5" font-weight="600" fill="#e2e8f0" text-anchor="middle">PyTorch · LoRA</text>
+    <rect x="563.7" y="160" width="63.1" height="28" rx="9" fill="#8b5cf6" fill-opacity="0.12" stroke="#ec4899" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="595.2" y="178.5" font-size="12.5" font-weight="600" fill="#e2e8f0" text-anchor="middle">MySQL</text>
+
+    <!-- repo path -->
+    <text x="960" y="180" font-size="12" fill="#64748b" text-anchor="end" font-family="Consolas, 'Cascadia Code', monospace">github.com/Christina-Assistant/Vesper</text>
+  </g>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-label="Nebula Blog — 个人博客系统">
+  <title>Nebula Blog — 个人博客系统</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="1" stop-color="#060916"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f43f5e" stop-opacity="0.85"/>
+      <stop offset="0.55" stop-color="#a855f7" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#334155" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f43f5e"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="num" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f43f5e"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="198" rx="20" fill="url(#bg)" stroke="url(#border)" stroke-width="1.5"/>
+  <circle cx="900" cy="40" r="190" fill="url(#glow)">
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="6s" repeatCount="indefinite"/>
+  </circle>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">
+    <!-- index + divider -->
+    <text x="42" y="124" font-size="58" font-weight="800" fill="url(#num)">06</text>
+    <line x1="122" y1="42" x2="122" y2="158" stroke="#1e293b" stroke-width="1.5"/>
+
+    <!-- badge -->
+    <rect x="900.8" y="24" width="59.2" height="26" rx="13" fill="#f43f5e" fill-opacity="0.14" stroke="#f43f5e" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="930.4" y="41.5" font-size="12" font-weight="700" letter-spacing="1.5" fill="#f43f5e" text-anchor="middle">BLOG</text>
+
+    <!-- monogram -->
+    <rect x="884" y="64" width="76" height="76" rx="20" fill="url(#accent)" opacity="0.92"/>
+    <text x="922" y="111.8" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">B</text>
+
+    <!-- copy -->
+    <text x="142" y="80" font-size="32" font-weight="800" fill="#f8fafc">Nebula Blog</text>
+    <text x="142" y="112" font-size="17" font-weight="500" fill="#94a3b8">个人博客系统</text>
+    <text x="142" y="144" font-size="14.5" fill="#cbd5e1">Go/Gin blog backend with MySQL, Redis and MinIO-backed media storage.</text>
+
+    <!-- chips -->
+    <rect x="142.0" y="160" width="86.6" height="28" rx="9" fill="#f43f5e" fill-opacity="0.12" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="185.3" y="178.5" font-size="12.5" font-weight="600" fill="#e2e8f0" text-anchor="middle">Go · Gin</text>
+    <rect x="237.6" y="160" width="63.1" height="28" rx="9" fill="#f43f5e" fill-opacity="0.12" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="269.1" y="178.5" font-size="12.5" font-weight="600" fill="#e2e8f0" text-anchor="middle">MySQL</text>
+    <rect x="309.7" y="160" width="63.1" height="28" rx="9" fill="#f43f5e" fill-opacity="0.12" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="341.2" y="178.5" font-size="12.5" font-weight="600" fill="#e2e8f0" text-anchor="middle">Redis</text>
+    <rect x="381.8" y="160" width="63.1" height="28" rx="9" fill="#f43f5e" fill-opacity="0.12" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="413.3" y="178.5" font-size="12.5" font-weight="600" fill="#e2e8f0" text-anchor="middle">MinIO</text>
+
+    <!-- repo path -->
+    <text x="960" y="180" font-size="12" fill="#64748b" text-anchor="end" font-family="Consolas, 'Cascadia Code', monospace">github.com/Christina-Assistant/blog</text>
+  </g>
+</svg>
