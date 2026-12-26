@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="Tech arsenal orbit map">
+  <title>Tech arsenal — orbiting stack</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050816"/>
+      <stop offset="0.55" stop-color="#0a1030"/>
+      <stop offset="1" stop-color="#060818"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#93c5fd" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="gridFade" cx="0.5" cy="0.55" r="0.7">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask"><rect width="1000" height="520" fill="url(#gridFade)"/></mask>
+    <radialGradient id="vignette" cx="0.5" cy="0.55" r="0.75">
+      <stop offset="0.5" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.65"/>
+    </radialGradient>
+    <radialGradient id="coreGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#818cf8" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#22d3ee" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blob" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="70"/>
+    </filter>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="520" fill="url(#bg)"/>
+  <rect width="1000" height="520" fill="url(#grid)" mask="url(#gridMask)"/>
+  <g filter="url(#blob)">
+    <circle cx="140" cy="110" r="130" fill="#0891b2" opacity="0.42">
+      <animate attributeName="cx" values="140;210;140" dur="16s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="870" cy="120" r="150" fill="#7c3aed" opacity="0.45">
+      <animate attributeName="cx" values="870;800;870" dur="19s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="540" cy="520" r="150" fill="#db2777" opacity="0.28">
+      <animate attributeName="cx" values="540;620;540" dur="21s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- header -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">
+    <text x="36" y="52" font-size="22" font-weight="800" letter-spacing="4" fill="url(#titleGrad)">TECH ARSENAL</text>
+    <text x="36" y="76" font-size="13" fill="#94a3b8">技术星图 · 每个节点都在真实项目里跑过</text>
+    <text x="964" y="52" font-size="12" letter-spacing="3" fill="#64748b" text-anchor="end" font-family="Consolas, 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace">v2026.12</text>
+  </g>
+
+  <!-- corner brackets -->
+  <g stroke="#22d3ee" stroke-opacity="0.45" stroke-width="2" fill="none">
+    <path d="M22 52 V22 H52"/>
+    <path d="M978 52 V22 H948"/>
+    <path d="M22 468 V498 H52"/>
+    <path d="M978 468 V498 H948"/>
+  </g>
+
+  <!-- orbits -->
+    <path id="orbit-0" d="M 630 295 A 130 50 0 1 1 370 295 A 130 50 0 1 1 630 295" fill="none" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.4" stroke-dasharray="5 9">
+      <animate attributeName="stroke-dashoffset" from="0" to="-140" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <path id="orbit-1" d="M 735 295 A 235 92 0 1 1 265 295 A 235 92 0 1 1 735 295" fill="none" stroke="#a78bfa" stroke-opacity="0.32" stroke-width="1.4" stroke-dasharray="5 9">
+      <animate attributeName="stroke-dashoffset" from="0" to="-140" dur="11s" repeatCount="indefinite"/>
+    </path>
+    <path id="orbit-2" d="M 840 295 A 340 134 0 1 1 160 295 A 340 134 0 1 1 840 295" fill="none" stroke="#f472b6" stroke-opacity="0.32" stroke-width="1.4" stroke-dasharray="5 9">
+      <animate attributeName="stroke-dashoffset" from="0" to="-140" dur="14s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="606.5" cy="323.7" r="1.6" fill="#7dd3fc" opacity="0.55"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="400.4" cy="327.1" r="1.2" fill="#7dd3fc" opacity="0.55"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.0s" repeatCount="indefinite"/></circle>
+    <circle cx="466.4" cy="246.7" r="1.8" fill="#7dd3fc" opacity="0.55"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.6s" repeatCount="indefinite"/></circle>
+    <circle cx="591.9" cy="259.6" r="1.1" fill="#7dd3fc" opacity="0.55"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.9s" repeatCount="indefinite"/></circle>
+    <circle cx="692.5" cy="347.8" r="1.6" fill="#c4b5fd" opacity="0.55"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="320.0" cy="354.1" r="1.2" fill="#c4b5fd" opacity="0.55"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.0s" repeatCount="indefinite"/></circle>
+    <circle cx="439.2" cy="206.1" r="1.8" fill="#c4b5fd" opacity="0.55"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.6s" repeatCount="indefinite"/></circle>
+    <circle cx="666.2" cy="229.9" r="1.1" fill="#c4b5fd" opacity="0.55"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.9s" repeatCount="indefinite"/></circle>
+    <circle cx="778.5" cy="371.9" r="1.6" fill="#f9a8d4" opacity="0.55"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="239.5" cy="381.1" r="1.2" fill="#f9a8d4" opacity="0.55"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.0s" repeatCount="indefinite"/></circle>
+    <circle cx="412.0" cy="165.6" r="1.8" fill="#f9a8d4" opacity="0.55"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.6s" repeatCount="indefinite"/></circle>
+    <circle cx="740.4" cy="200.2" r="1.1" fill="#f9a8d4" opacity="0.55"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.9s" repeatCount="indefinite"/></circle>
+
+  <!-- core -->
+  <g>
+    <circle cx="500" cy="295" r="120" fill="url(#coreGlow)">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="500" cy="295" r="48" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.5">
+      <animate attributeName="r" values="48;92" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.55;0" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="500" cy="295" r="48" fill="none" stroke="#a78bfa" stroke-width="1.5" opacity="0.5">
+      <animate attributeName="r" values="48;92" dur="3.2s" begin="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.55;0" dur="3.2s" begin="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="500" cy="295" r="48" fill="#818cf8" opacity="0.5" filter="url(#softGlow)"/>
+    <circle cx="500" cy="295" r="42" fill="url(#core)" stroke="#e0f2fe" stroke-opacity="0.35" stroke-width="1.5"/>
+    <text x="500" y="306" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">CA</text>
+  </g>
+
+  <!-- planets -->
+  <g>
+    <g>
+      <animateMotion dur="16s" begin="-0.00s" repeatCount="indefinite" path="M 630 295 A 130 50 0 1 1 370 295 A 130 50 0 1 1 630 295"/>
+      <circle r="13" fill="#54C5F8" opacity="0.22"/>
+      <circle r="7" fill="#54C5F8"/>
+      <circle r="2.4" fill="#ffffff" opacity="0.9"/>
+      <rect x="15" y="-13" width="77.4" height="26" rx="13" fill="#0b1026" fill-opacity="0.9" stroke="#54C5F8" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="53.7" y="4.5" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">Flutter</text>
+    </g>
+    <g>
+      <animateMotion dur="16s" begin="-4.00s" repeatCount="indefinite" path="M 630 295 A 130 50 0 1 1 370 295 A 130 50 0 1 1 630 295"/>
+      <circle r="13" fill="#00ADD8" opacity="0.22"/>
+      <circle r="7" fill="#00ADD8"/>
+      <circle r="2.4" fill="#ffffff" opacity="0.9"/>
+      <rect x="15" y="-13" width="37.8" height="26" rx="13" fill="#0b1026" fill-opacity="0.9" stroke="#00ADD8" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="33.9" y="4.5" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">Go</text>
+    </g>
+    <g>
+      <animateMotion dur="16s" begin="-8.00s" repeatCount="indefinite" path="M 630 295 A 130 50 0 1 1 370 295 A 130 50 0 1 1 630 295"/>
+      <circle r="13" fill="#2563EB" opacity="0.22"/>
+      <circle r="7" fill="#2563EB"/>
+      <circle r="2.4" fill="#ffffff" opacity="0.9"/>
+      <rect x="15" y="-13" width="53.7" height="26" rx="13" fill="#0b1026" fill-opacity="0.9" stroke="#2563EB" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="41.9" y="4.5" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">Dart</text>
+    </g>
+    <g>
+      <animateMotion dur="16s" begin="-12.00s" repeatCount="indefinite" path="M 630 295 A 130 50 0 1 1 370 295 A 130 50 0 1 1 630 295"/>
+      <circle r="13" fill="#F97316" opacity="0.22"/>
+      <circle r="7" fill="#F97316"/>
+      <circle r="2.4" fill="#ffffff" opacity="0.9"/>
+      <rect x="15" y="-13" width="53.7" height="26" rx="13" fill="#0b1026" fill-opacity="0.9" stroke="#F97316" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="41.9" y="4.5" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">Rust</text>
+    </g>
+    <g>
+      <animateMotion dur="24s" begin="-0.00s" repeatCount="indefinite" path="M 735 295 A 235 92 0 1 0 265 295 A 235 92 0 1 0 735 295"/>
+      <circle r="13" fill="#FACC15" opacity="0.22"/>
+      <circle r="7" fill="#FACC15"/>
+      <circle r="2.4" fill="#ffffff" opacity="0.9"/>
+      <rect x="15" y="-13" width="69.5" height="26" rx="13" fill="#0b1026" fill-opacity="0.9" stroke="#FACC15" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="49.8" y="4.5" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">Python</text>
+    </g>
+    <g>
+      <animateMotion dur="24s" begin="-4.80s" repeatCount="indefinite" path="M 735 295 A 235 92 0 1 0 265 295 A 235 92 0 1 0 735 295"/>
+      <circle r="13" fill="#6366F1" opacity="0.22"/>
+      <circle r="7" fill="#6366F1"/>
+      <circle r="2.4" fill="#ffffff" opacity="0.9"/>
+      <rect x="15" y="-13" width="101.2" height="26" rx="13" fill="#0b1026" fill-opacity="0.9" stroke="#6366F1" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="65.6" y="4.5" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">TypeScript</text>
+    </g>
+    <g>
+      <animateMotion dur="24s" begin="-9.60s" repeatCount="indefinite" path="M 735 295 A 235 92 0 1 0 265 295 A 235 92 0 1 0 735 295"/>
+      <circle r="13" fill="#22D3EE" opacity="0.22"/>
+      <circle r="7" fill="#22D3EE"/>
+      <circle r="2.4" fill="#ffffff" opacity="0.9"/>
+      <rect x="15" y="-13" width="61.6" height="26" rx="13" fill="#0b1026" fill-opacity="0.9" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="45.8" y="4.5" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">React</text>
+    </g>
+    <g>
+      <animateMotion dur="24s" begin="-14.40s" repeatCount="indefinite" path="M 735 295 A 235 92 0 1 0 265 295 A 235 92 0 1 0 735 295"/>
+      <circle r="13" fill="#EF4444" opacity="0.22"/>
+      <circle r="7" fill="#EF4444"/>
+      <circle r="2.4" fill="#ffffff" opacity="0.9"/>
+      <rect x="15" y="-13" width="61.6" height="26" rx="13" fill="#0b1026" fill-opacity="0.9" stroke="#EF4444" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="45.8" y="4.5" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">Redis</text>
+    </g>
+    <g>
+      <animateMotion dur="24s" begin="-19.20s" repeatCount="indefinite" path="M 735 295 A 235 92 0 1 0 265 295 A 235 92 0 1 0 735 295"/>
+      <circle r="13" fill="#F29111" opacity="0.22"/>
+      <circle r="7" fill="#F29111"/>
+      <circle r="2.4" fill="#ffffff" opacity="0.9"/>
+      <rect x="15" y="-13" width="61.6" height="26" rx="13" fill="#0b1026" fill-opacity="0.9" stroke="#F29111" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="45.8" y="4.5" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">MySQL</text>
+    </g>
+    <g>
+      <animateMotion dur="34s" begin="-0.00s" repeatCount="indefinite" path="M 840 295 A 340 134 0 1 1 160 295 A 340 134 0 1 1 840 295"/>
+      <circle r="13" fill="#2496ED" opacity="0.22"/>
+      <circle r="7" fill="#2496ED"/>
+      <circle r="2.4" fill="#ffffff" opacity="0.9"/>
+      <rect x="15" y="-13" width="69.5" height="26" rx="13" fill="#0b1026" fill-opacity="0.9" stroke="#2496ED" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="49.8" y="4.5" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">Docker</text>
+    </g>
+    <g>
+      <animateMotion dur="34s" begin="-8.50s" repeatCount="indefinite" path="M 840 295 A 340 134 0 1 1 160 295 A 340 134 0 1 1 840 295"/>
+      <circle r="13" fill="#FCC624" opacity="0.22"/>
+      <circle r="7" fill="#FCC624"/>
+      <circle r="2.4" fill="#ffffff" opacity="0.9"/>
+      <rect x="15" y="-13" width="61.6" height="26" rx="13" fill="#0b1026" fill-opacity="0.9" stroke="#FCC624" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="45.8" y="4.5" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">Linux</text>
+    </g>
+    <g>
+      <animateMotion dur="34s" begin="-17.00s" repeatCount="indefinite" path="M 840 295 A 340 134 0 1 1 160 295 A 340 134 0 1 1 840 295"/>
+      <circle r="13" fill="#EC4899" opacity="0.22"/>
+      <circle r="7" fill="#EC4899"/>
+      <circle r="2.4" fill="#ffffff" opacity="0.9"/>
+      <rect x="15" y="-13" width="61.6" height="26" rx="13" fill="#0b1026" fill-opacity="0.9" stroke="#EC4899" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="45.8" y="4.5" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">MinIO</text>
+    </g>
+    <g>
+      <animateMotion dur="34s" begin="-25.50s" repeatCount="indefinite" path="M 840 295 A 340 134 0 1 1 160 295 A 340 134 0 1 1 840 295"/>
+      <circle r="13" fill="#10B981" opacity="0.22"/>
+      <circle r="7" fill="#10B981"/>
+      <circle r="2.4" fill="#ffffff" opacity="0.9"/>
+      <rect x="15" y="-13" width="93.3" height="26" rx="13" fill="#0b1026" fill-opacity="0.9" stroke="#10B981" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="61.6" y="4.5" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif">WebSocket</text>
+    </g>
+  </g>
+
+  <!-- footer legend -->
+  <g font-family="Consolas, 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Menlo, monospace" font-size="11.5" fill="#64748b" letter-spacing="1.5">
+    <text x="36" y="486">INNER · LANGUAGES</text>
+    <text x="500" y="486" text-anchor="middle">MIDDLE · APPS &amp; DATA</text>
+    <text x="964" y="486" text-anchor="end">OUTER · INFRA &amp; PROTOCOL</text>
+  </g>
+
+  <rect width="1000" height="520" fill="url(#vignette)" pointer-events="none"/>
+</svg>

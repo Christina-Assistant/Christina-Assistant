@@ -24,60 +24,17 @@
 - 🧩 **偏爱** → 实时通信、端侧原生能力、AI 推理，以及把体验细节抠到像素级
 - 🌱 **做法** → 小步快跑，公开构建（building in public），真机验证
 
-## 🛠️ 技术栈
+## ⚡ 技术展示
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,rust,flutter,dart,ts,js,python,java,react,vue,vite,tauri,mysql,redis,docker,linux,git,githubactions&perline=9" alt="Tech stack"/>
+  <img src="assets/tech-galaxy.svg" alt="Tech arsenal — orbiting stack" width="100%"/>
 </p>
+
+> 会转的技术星图：内圈是主力语言，中圈是应用与数据层，外圈是基础设施与协议 —— 每个节点都在真实项目里跑过。
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
-  <img src="https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white" alt="MinIO"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="assets/terminal.svg" alt="christina@dev — cat stack.json" width="100%"/>
 </p>
-
-## 🚀 精选项目
-
-<p align="center">
-  <a href="https://github.com/Christina-Assistant/Link"><img src="assets/project-link.svg" alt="PawLink · Link" width="100%"/></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Christina-Assistant/Vesper"><img src="assets/project-vesper.svg" alt="Vesper" width="100%"/></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Christina-Assistant/Multi-person-timer"><img src="assets/project-timer.svg" alt="Multi-person Timer" width="100%"/></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Christina-Assistant/Tauri-Chat"><img src="assets/project-tauri-chat.svg" alt="Tauri Chat" width="100%"/></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Christina-Assistant/app-factory"><img src="assets/project-app-factory.svg" alt="App Factory" width="100%"/></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Christina-Assistant/blog"><img src="assets/project-blog.svg" alt="Nebula Blog" width="100%"/></a>
-</p>
-
-### 🧪 其他实验与玩具
-
-| 仓库 | 说明 |
-| --- | --- |
-| [Link-manager](https://github.com/Christina-Assistant/Link-manager) | Link 配套管理工具 · JavaScript / Rust |
-| [novel-backend](https://github.com/Christina-Assistant/novel-backend) · [novel-website](https://github.com/Christina-Assistant/novel-website) | 小说站后端 / 前端 |
-| [Meeting](https://github.com/Christina-Assistant/Meeting) | 会议应用 · Electron / Java |
-| [agent](https://github.com/Christina-Assistant/agent) | AI Agent 实验 |
-| [go_bank](https://github.com/Christina-Assistant/go_bank) · [python-examples](https://github.com/Christina-Assistant/python-examples) · [Rust-examles](https://github.com/Christina-Assistant/Rust-examles) | 语言练习与示例 |
 
 ## 📊 GitHub 数据
 
